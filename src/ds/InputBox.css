@@ -1,0 +1,104 @@
+/* input-box family. Each kind reads its own component/input-box-<kind>/* tokens. */
+.gg-input--text {
+  --ib-gap: var(--component-input-box-text-gap); --ib-field-gap: var(--component-input-box-text-field-gap);
+  --ib-px: var(--component-input-box-text-field-padding-x); --ib-py: var(--component-input-box-text-field-padding-y);
+  --ib-radius: var(--component-input-box-text-field-radius); --ib-bw: var(--component-input-box-text-field-border-width);
+  --ib-bg: var(--component-input-box-text-field-bg-default); --ib-bg-disabled: var(--component-input-box-text-field-bg-disabled);
+  --ib-border: var(--component-input-box-text-field-border-default); --ib-border-focus: var(--component-input-box-text-field-border-focused);
+  --ib-border-error: var(--component-input-box-text-field-border-error); --ib-border-disabled: var(--component-input-box-text-field-border-disabled);
+  --ib-label: var(--component-input-box-text-label-text); --ib-label-disabled: var(--component-input-box-text-label-disabled);
+  --ib-value: var(--component-input-box-text-value-text); --ib-placeholder: var(--component-input-box-text-value-placeholder); --ib-value-disabled: var(--component-input-box-text-value-disabled);
+  --ib-helper: var(--component-input-box-text-helper-text); --ib-helper-error: var(--component-input-box-text-helper-error);
+  --ib-icon: var(--component-input-box-text-icon-default); --ib-icon-error: var(--component-input-box-text-icon-error); --ib-icon-disabled: var(--component-input-box-text-icon-disabled);
+  --ib-caret: var(--component-input-box-text-caret);
+}
+.gg-input--masked {
+  --ib-gap: var(--component-input-box-masked-gap); --ib-field-gap: var(--component-input-box-masked-field-gap);
+  --ib-px: var(--component-input-box-masked-field-padding-x); --ib-py: var(--component-input-box-masked-field-padding-y);
+  --ib-radius: var(--component-input-box-masked-field-radius); --ib-bw: var(--component-input-box-masked-field-border-width);
+  --ib-bg: var(--component-input-box-masked-field-bg-default); --ib-bg-disabled: var(--component-input-box-masked-field-bg-disabled);
+  --ib-border: var(--component-input-box-masked-field-border-default); --ib-border-focus: var(--component-input-box-masked-field-border-focused);
+  --ib-border-error: var(--component-input-box-masked-field-border-error); --ib-border-disabled: var(--component-input-box-masked-field-border-disabled);
+  --ib-label: var(--component-input-box-masked-label-text); --ib-label-disabled: var(--component-input-box-masked-label-disabled);
+  --ib-value: var(--component-input-box-masked-value-text); --ib-placeholder: var(--component-input-box-masked-value-placeholder); --ib-value-disabled: var(--component-input-box-masked-value-disabled);
+  --ib-helper: var(--component-input-box-masked-helper-text); --ib-helper-error: var(--component-input-box-masked-helper-error);
+  --ib-icon: var(--component-input-box-masked-icon-default); --ib-icon-error: var(--component-input-box-masked-icon-error); --ib-icon-disabled: var(--component-input-box-masked-icon-disabled);
+  --ib-caret: var(--component-input-box-masked-caret);
+}
+.gg-input--date {
+  --ib-gap: var(--component-input-box-date-gap); --ib-field-gap: var(--component-input-box-date-field-gap);
+  --ib-px: var(--component-input-box-date-field-padding-x); --ib-py: var(--component-input-box-date-field-padding-y);
+  --ib-radius: var(--component-input-box-date-field-radius); --ib-bw: var(--component-input-box-date-field-border-width);
+  --ib-bg: var(--component-input-box-date-field-bg-default); --ib-bg-disabled: var(--component-input-box-date-field-bg-disabled);
+  --ib-border: var(--component-input-box-date-field-border-default); --ib-border-focus: var(--component-input-box-date-field-border-focused);
+  --ib-border-error: var(--component-input-box-date-field-border-error); --ib-border-disabled: var(--component-input-box-date-field-border-disabled);
+  --ib-label: var(--component-input-box-date-label-text); --ib-label-disabled: var(--component-input-box-date-label-disabled);
+  --ib-value: var(--component-input-box-date-value-text); --ib-placeholder: var(--component-input-box-date-value-placeholder); --ib-value-disabled: var(--component-input-box-date-value-disabled);
+  --ib-helper: var(--component-input-box-date-helper-text); --ib-helper-error: var(--component-input-box-date-helper-error);
+  --ib-icon: var(--component-input-box-date-icon-default); --ib-icon-error: var(--component-input-box-date-icon-error); --ib-icon-disabled: var(--component-input-box-date-icon-disabled);
+  --ib-caret: var(--component-input-box-date-caret);
+}
+.gg-input--dropdown {
+  --ib-gap: var(--component-input-box-dropdown-gap); --ib-field-gap: var(--component-input-box-dropdown-field-gap);
+  --ib-px: var(--component-input-box-dropdown-field-padding-x); --ib-py: var(--component-input-box-dropdown-field-padding-y);
+  --ib-radius: var(--component-input-box-dropdown-field-radius); --ib-bw: var(--component-input-box-dropdown-field-border-width);
+  --ib-bg: var(--component-input-box-dropdown-field-bg-default); --ib-bg-disabled: var(--component-input-box-dropdown-field-bg-disabled);
+  --ib-border: var(--component-input-box-dropdown-field-border-default); --ib-border-focus: var(--component-input-box-dropdown-field-border-focused);
+  --ib-border-error: var(--component-input-box-dropdown-field-border-error); --ib-border-disabled: var(--component-input-box-dropdown-field-border-disabled);
+  --ib-label: var(--component-input-box-dropdown-label-text); --ib-label-disabled: var(--component-input-box-dropdown-label-disabled);
+  --ib-value: var(--component-input-box-dropdown-value-text); --ib-placeholder: var(--component-input-box-dropdown-value-placeholder); --ib-value-disabled: var(--component-input-box-dropdown-value-disabled);
+  --ib-helper: var(--component-input-box-dropdown-helper-text); --ib-helper-error: var(--component-input-box-dropdown-helper-error);
+  --ib-icon: var(--component-input-box-dropdown-icon-default); --ib-icon-error: var(--component-input-box-dropdown-icon-error); --ib-icon-disabled: var(--component-input-box-dropdown-icon-disabled);
+  --ib-caret: var(--component-input-box-dropdown-field-border-focused);
+}
+
+.gg-input { display: flex; flex-direction: column; gap: var(--ib-gap); width: 100%; font-family: var(--typography-family-primary); }
+.gg-input__label {
+  color: var(--ib-label);
+  font-size: var(--typography-caption-c14-med-size); line-height: var(--typography-caption-c14-med-line-height); font-weight: var(--typography-caption-c14-med-font-weight);
+}
+.gg-input__field {
+  display: flex; align-items: center; gap: var(--ib-field-gap);
+  padding: var(--ib-py) var(--ib-px);
+  background: var(--ib-bg);
+  border: var(--ib-bw) solid var(--ib-border);
+  border-radius: var(--ib-radius);
+  transition: border-color 120ms ease;
+  position: relative;
+}
+.gg-input__field:focus-within { border-color: var(--ib-border-focus); }
+.gg-input__control {
+  flex: 1; min-width: 0; border: 0; outline: 0; padding: 0; margin: 0; background: transparent;
+  color: var(--ib-value); caret-color: var(--ib-caret);
+  font: inherit;
+  font-size: var(--typography-body-b16-reg-size); line-height: var(--typography-body-b16-reg-line-height); font-weight: var(--typography-body-b16-reg-font-weight);
+  appearance: none; -webkit-appearance: none;
+}
+.gg-input__control::placeholder { color: var(--ib-placeholder); opacity: 1; }
+.gg-input__icon { color: var(--ib-icon); flex: none; }
+.gg-input__helper {
+  margin: 0; color: var(--ib-helper);
+  font-size: var(--typography-caption-c14-reg-size); line-height: var(--typography-caption-c14-reg-line-height); font-weight: var(--typography-caption-c14-reg-font-weight);
+}
+.gg-input__toggle { display: inline-flex; padding: 0; border: 0; background: none; color: var(--ib-icon); cursor: pointer; border-radius: 4px; }
+.gg-input__toggle:focus-visible { outline: 2px solid var(--ib-border-focus); outline-offset: 2px; }
+
+/* Error and Error empty */
+.gg-input.is-error .gg-input__field, .gg-input.is-error .gg-input__field:focus-within { border-color: var(--ib-border-error); }
+.gg-input.is-error .gg-input__helper { color: var(--ib-helper-error); }
+.gg-input.is-error .gg-input__icon, .gg-input.is-error .gg-input__toggle { color: var(--ib-icon-error); }
+
+/* Disabled */
+.gg-input.is-disabled .gg-input__label { color: var(--ib-label-disabled); }
+.gg-input.is-disabled .gg-input__field { background: var(--ib-bg-disabled); border-color: var(--ib-border-disabled); }
+.gg-input.is-disabled .gg-input__control { color: var(--ib-value-disabled); cursor: not-allowed; }
+.gg-input.is-disabled .gg-input__control::placeholder { color: var(--ib-value-disabled); }
+.gg-input.is-disabled .gg-input__icon, .gg-input.is-disabled .gg-input__toggle { color: var(--ib-icon-disabled); }
+
+/* Dropdown: empty select shows the placeholder colour; the chevron does not block taps */
+.gg-input--dropdown .gg-input__control { cursor: pointer; padding-right: 28px; margin-right: -28px; }
+.gg-input--dropdown .gg-input__control:invalid, .gg-input--dropdown .gg-input__control:has(option[value='']:checked) { color: var(--ib-placeholder); }
+.gg-input__icon--fixed { pointer-events: none; }
+
+/* Date: hide the browser's own picker icon but keep it clickable under ours */
+.gg-input--date .gg-input__control::-webkit-calendar-picker-indicator { opacity: 0; position: absolute; right: var(--ib-px); width: 24px; height: 24px; cursor: pointer; }

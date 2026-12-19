@@ -1,0 +1,8 @@
+/* Android system bars (mock-ups): component/system-bar/* tokens. Light bars sit on the screen background. */
+.gg-status-bar, .gg-nav-bar { display: flex; align-items: center; width: 100%; box-sizing: border-box; color: var(--component-system-bar-icon); }
+.gg-status-bar { height: 34px; justify-content: space-between; padding: 0 16px; }
+.gg-status-bar__time { font-family: 'Roboto', system-ui, sans-serif; font-weight: 500; font-size: 14px; color: var(--component-system-bar-text); }
+.gg-status-bar__icons { display: inline-flex; align-items: center; gap: 6px; }
+.gg-nav-bar { height: 48px; justify-content: space-around; padding: 0 56px; opacity: .55; }
+.gg-status-bar.is-dark, .gg-nav-bar.is-dark { background: var(--component-system-bar-bg-dark); color: var(--component-system-bar-icon-dark); }
+.gg-status-bar.is-dark .gg-status-bar__time { color: var(--component-system-bar-text-dark); }

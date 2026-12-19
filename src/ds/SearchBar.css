@@ -1,0 +1,18 @@
+/* search-bar: component/search-bar/* tokens. */
+.gg-search {
+  display: flex; align-items: center; gap: var(--component-search-bar-gap);
+  height: 48px; box-sizing: border-box; width: 100%;
+  padding: 0 var(--component-search-bar-padding-x);
+  background: var(--component-search-bar-bg);
+  border: 1px solid var(--component-search-bar-border);
+  border-radius: var(--component-search-bar-radius);
+  color: var(--component-search-bar-icon);
+  font-family: var(--typography-family-primary); text-align: left; cursor: pointer;
+}
+.gg-search svg { flex: none; }
+.gg-search:focus-visible { outline: 2px solid var(--component-search-bar-icon); outline-offset: 2px; }
+.gg-search__placeholder {
+  flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  color: var(--component-search-bar-placeholder);
+  font-size: var(--typography-body-b16-reg-size); line-height: var(--typography-body-b16-reg-line-height); font-weight: var(--typography-body-b16-reg-font-weight);
+}

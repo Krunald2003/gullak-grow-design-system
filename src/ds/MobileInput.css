@@ -1,0 +1,40 @@
+/* Mobile input: component/mobile-input/* tokens. Number text is T18 Regular. */
+.gg-mobile { display: flex; flex-direction: column; gap: var(--component-mobile-input-helper-text-gap); width: 100%; font-family: var(--typography-family-primary); }
+.gg-mobile__field {
+  display: flex; align-items: center; gap: var(--component-mobile-input-field-color-gap);
+  height: 52px; box-sizing: border-box;
+  padding: var(--component-mobile-input-field-color-padding-y) var(--component-mobile-input-field-color-padding-x);
+  background: var(--component-mobile-input-field-color-bg-default);
+  border: var(--component-mobile-input-field-color-border-width-default) solid var(--component-mobile-input-field-color-border-default);
+  border-radius: var(--component-mobile-input-field-color-radius);
+  transition: border-color 120ms ease;
+}
+.gg-mobile__field:focus-within { border-color: var(--component-mobile-input-field-color-border-focused); border-width: var(--component-mobile-input-field-color-border-width-active); }
+.gg-mobile__prefix, .gg-mobile__control {
+  font-size: var(--typography-title-t18-reg-size); line-height: var(--typography-title-t18-reg-line-height); font-weight: var(--typography-title-t18-reg-font-weight);
+}
+.gg-mobile__prefix { color: var(--component-mobile-input-infield-text-prefix); }
+.gg-mobile__divider { width: 1px; height: 24px; background: var(--component-mobile-input-divider); flex: none; }
+.gg-mobile__control {
+  flex: 1; min-width: 0; border: 0; outline: 0; padding: 0; background: transparent; font-family: inherit;
+  color: var(--component-mobile-input-infield-text-value); caret-color: var(--component-mobile-input-caret);
+  font-variant-numeric: tabular-nums;
+}
+.gg-mobile__control::placeholder { color: var(--component-mobile-input-infield-text-placeholder); opacity: 1; }
+.gg-mobile__helper {
+  display: flex; align-items: center; gap: var(--component-mobile-input-helper-text-gap); margin: 0;
+  font-size: var(--typography-caption-c14-reg-size); line-height: var(--typography-caption-c14-reg-line-height); font-weight: var(--typography-caption-c14-reg-font-weight);
+}
+
+.gg-mobile.is-error .gg-mobile__field { border-color: var(--component-mobile-input-field-color-border-error); }
+.gg-mobile.is-error .gg-mobile__prefix, .gg-mobile.is-error .gg-mobile__control { color: var(--component-mobile-input-infield-text-error); }
+.gg-mobile.is-error .gg-mobile__helper { color: var(--component-mobile-input-helper-text-error); }
+.gg-mobile.is-error .gg-mobile__helper svg { color: var(--component-mobile-input-icon-error); }
+
+.gg-mobile.is-success .gg-mobile__field { border-color: var(--component-mobile-input-field-color-border-success); }
+.gg-mobile.is-success .gg-mobile__prefix, .gg-mobile.is-success .gg-mobile__control { color: var(--component-mobile-input-infield-text-success); }
+.gg-mobile.is-success .gg-mobile__helper { color: var(--component-mobile-input-helper-text-success); }
+.gg-mobile.is-success .gg-mobile__helper svg { color: var(--component-mobile-input-icon-success); }
+
+.gg-mobile.is-disabled .gg-mobile__field { background: var(--component-mobile-input-field-color-bg-disabled); }
+.gg-mobile.is-disabled .gg-mobile__prefix, .gg-mobile.is-disabled .gg-mobile__control, .gg-mobile.is-disabled .gg-mobile__control::placeholder { color: var(--component-mobile-input-infield-text-disabled); }

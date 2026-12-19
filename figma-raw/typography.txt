@@ -1,0 +1,11 @@
+# Typography collection (modes: english, hindi, marathi). Values alias Base.
+# name (without "typography/") = english[,hindi,marathi]   (one value = same in every mode)
+family/primary=font/family/latin,font/family/devanagari,font/family/devanagari
+display/d26=number/26 | number/29,number/38,number/38
+heading/h23=number/23 | number/28,number/31,number/31
+title/t18=number/18 | number/21,number/29,number/29
+body/b16=number/16 | number/21,number/26,number/26
+caption/c14=number/14 | number/20,number/23,number/23
+# Each group has four weights (reg, med, semi, bold) with the size and line heights above:
+#   typography/<group>/<code>-<weight>/size, /line-height, /font-weight
+weights=reg:font/weight/regular,med:font/weight/medium,semi:font/weight/semi-bold,bold:font/weight/bold

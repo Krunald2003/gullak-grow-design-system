@@ -1,0 +1,35 @@
+/* checkbox: component/checkbox/* tokens. Box 20, row min 48. */
+.gg-checkbox {
+  display: flex; align-items: flex-start; gap: var(--component-checkbox-gap);
+  padding: var(--component-checkbox-padding-y) 0; min-height: 48px; box-sizing: border-box;
+  font-family: var(--typography-family-primary); cursor: pointer; width: 100%;
+}
+.gg-checkbox__slot { position: relative; display: flex; align-items: center; height: 24px; flex: none; }
+.gg-checkbox__input { position: absolute; inset: 0; width: 20px; height: 24px; margin: 0; opacity: 0; cursor: inherit; }
+.gg-checkbox__box {
+  display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; box-sizing: border-box;
+  background: var(--component-checkbox-box-bg-default);
+  border: var(--component-checkbox-box-border-width) solid var(--component-checkbox-box-border-default);
+  border-radius: var(--component-checkbox-box-radius);
+  color: var(--component-checkbox-check);
+  transition: background-color 120ms ease, border-color 120ms ease;
+}
+.gg-checkbox__box svg { opacity: 0; transition: opacity 120ms ease; }
+.gg-checkbox__input:checked + .gg-checkbox__box { background: var(--component-checkbox-box-bg-checked); border-color: var(--component-checkbox-box-border-checked); }
+.gg-checkbox__input:checked + .gg-checkbox__box svg { opacity: 1; }
+.gg-checkbox__input:focus-visible + .gg-checkbox__box { outline: 2px solid var(--component-checkbox-box-border-checked); outline-offset: 2px; }
+.gg-checkbox__text { display: flex; flex-direction: column; gap: var(--component-checkbox-text-gap); }
+.gg-checkbox__label {
+  color: var(--component-checkbox-label-text);
+  font-size: var(--typography-body-b16-reg-size); line-height: var(--typography-body-b16-reg-line-height); font-weight: var(--typography-body-b16-reg-font-weight);
+}
+.gg-checkbox__helper {
+  color: var(--component-checkbox-helper-error);
+  font-size: var(--typography-caption-c14-reg-size); line-height: var(--typography-caption-c14-reg-line-height); font-weight: var(--typography-caption-c14-reg-font-weight);
+}
+.gg-checkbox.is-error .gg-checkbox__box, .gg-checkbox.is-error .gg-checkbox__input:checked + .gg-checkbox__box { border-color: var(--component-checkbox-box-border-error); }
+
+.gg-checkbox.is-disabled { cursor: not-allowed; }
+.gg-checkbox.is-disabled .gg-checkbox__box { background: var(--component-checkbox-box-bg-disabled); border-color: var(--component-checkbox-box-border-disabled); color: var(--component-checkbox-check-disabled); }
+.gg-checkbox.is-disabled .gg-checkbox__input:checked + .gg-checkbox__box { background: var(--component-checkbox-box-bg-disabled); border-color: var(--component-checkbox-box-border-disabled); }
+.gg-checkbox.is-disabled .gg-checkbox__label { color: var(--component-checkbox-label-disabled); }

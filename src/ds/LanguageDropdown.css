@@ -1,0 +1,34 @@
+/* language-dropdown: component/language-dropdown/* tokens. Trigger 48 tall, menu 200 wide. */
+.gg-lang { position: relative; display: inline-block; font-family: var(--typography-family-primary); }
+.gg-lang__trigger {
+  display: inline-flex; align-items: center; gap: var(--component-language-dropdown-trigger-gap);
+  height: 48px; box-sizing: border-box;
+  padding: var(--component-language-dropdown-trigger-padding-y) var(--component-language-dropdown-trigger-padding-x);
+  background: var(--component-language-dropdown-trigger-bg);
+  border: var(--component-language-dropdown-trigger-border-width-default) solid var(--component-language-dropdown-trigger-border-default);
+  border-radius: var(--component-language-dropdown-radius);
+  color: var(--component-language-dropdown-text-primary);
+  font: inherit; font-size: var(--typography-caption-c14-semi-size); line-height: var(--typography-caption-c14-semi-line-height); font-weight: var(--typography-caption-c14-semi-font-weight);
+  cursor: pointer;
+}
+.gg-lang__trigger svg { color: var(--component-language-dropdown-icon); }
+.gg-lang__trigger.is-open { border: var(--component-language-dropdown-trigger-border-width-open) solid var(--component-language-dropdown-trigger-border-open); }
+.gg-lang__trigger:focus-visible { outline: 2px solid var(--component-language-dropdown-trigger-border-open); outline-offset: 2px; }
+.gg-lang__menu {
+  position: absolute; top: calc(100% + var(--component-language-dropdown-menu-gap)); left: 0; z-index: 10;
+  width: 200px; margin: 0; padding: 0; list-style: none; overflow: hidden;
+  background: var(--component-language-dropdown-menu-bg);
+  border: 1px solid var(--component-language-dropdown-menu-border);
+  border-radius: var(--component-language-dropdown-menu-radius);
+}
+.gg-lang__item {
+  display: flex; align-items: center; gap: var(--component-language-dropdown-item-gap); min-height: 48px; box-sizing: border-box;
+  padding: var(--component-language-dropdown-item-padding-y) var(--component-language-dropdown-item-padding-x);
+  cursor: pointer; font-size: var(--typography-caption-c14-semi-size);
+}
+.gg-lang__item.is-selected, .gg-lang__item.is-active { background: var(--component-language-dropdown-item-bg-selected); }
+.gg-lang__item svg { color: var(--component-language-dropdown-icon); }
+.gg-lang__native { font-family: var(--typography-family-primary); color: var(--component-language-dropdown-text-primary); font-weight: var(--typography-caption-c14-semi-font-weight); line-height: var(--typography-caption-c14-semi-line-height); }
+.gg-lang__english { color: var(--component-language-dropdown-text-secondary); font-weight: var(--typography-caption-c14-reg-font-weight); line-height: var(--typography-caption-c14-reg-line-height); }
+.gg-lang__spacer { flex: 1; }
+.gg-lang__trigger span { font-family: var(--typography-family-primary); }

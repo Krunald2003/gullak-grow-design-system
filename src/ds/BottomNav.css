@@ -1,0 +1,19 @@
+/* bottom-nav + nav-item: component/bottom-nav/* tokens. */
+.gg-bottom-nav {
+  display: flex; justify-content: space-around; align-items: center; width: 100%; box-sizing: border-box;
+  padding: var(--semantic-padding-12) var(--semantic-padding-4) var(--semantic-padding-8);
+  background: var(--component-bottom-nav-bg); border-top: 1px solid var(--component-bottom-nav-border);
+  font-family: var(--typography-family-primary);
+}
+.gg-nav-item {
+  display: flex; flex-direction: column; align-items: center; gap: var(--semantic-spacing-4); min-width: 56px;
+  border: 0; background: none; padding: 0; cursor: pointer; font: inherit;
+}
+.gg-nav-item__indicator {
+  display: inline-flex; align-items: center; justify-content: center; width: 56px; height: 32px; border-radius: var(--semantic-radius-9999);
+  color: var(--component-bottom-nav-item-icon-default); transition: background-color 150ms ease;
+}
+.gg-nav-item__label { color: var(--component-bottom-nav-item-text-default); }
+.gg-nav-item.is-active .gg-nav-item__indicator { background: var(--component-bottom-nav-item-indicator); color: var(--component-bottom-nav-item-icon-active); }
+.gg-nav-item.is-active .gg-nav-item__label { color: var(--component-bottom-nav-item-text-active); }
+.gg-nav-item:focus-visible { outline: 2px solid var(--component-bottom-nav-item-icon-active); outline-offset: 2px; border-radius: 6px; }

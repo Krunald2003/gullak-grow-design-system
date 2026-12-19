@@ -1,0 +1,30 @@
+/* radio-option + _radio: component/radio-option/* and component/radio/* tokens. */
+.gg-radio-option {
+  position: relative; display: flex; align-items: center; gap: var(--component-radio-option-gap);
+  min-height: 48px; box-sizing: border-box; width: 100%;
+  padding: var(--component-radio-option-padding-y) var(--component-radio-option-padding-x);
+  background: var(--component-radio-option-bg-default);
+  border: var(--component-radio-option-border-width-default) solid var(--component-radio-option-border-default);
+  border-radius: var(--component-radio-option-radius);
+  font-family: var(--typography-family-primary); cursor: pointer;
+  transition: background-color 120ms ease, border-color 120ms ease;
+}
+.gg-radio-option__input { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; }
+.gg-radio-option__label {
+  flex: 1; color: var(--component-radio-option-text-default);
+  font-size: var(--typography-caption-c14-semi-size); line-height: var(--typography-caption-c14-semi-line-height); font-weight: var(--typography-caption-c14-semi-font-weight);
+}
+.gg-radio-option:has(.gg-radio-option__input:checked) {
+  background: var(--component-radio-option-bg-selected);
+  border: var(--component-radio-option-border-width-selected) solid var(--component-radio-option-border-selected);
+}
+.gg-radio-option:has(.gg-radio-option__input:focus-visible) { outline: 2px solid var(--component-radio-option-border-selected); outline-offset: 2px; }
+
+.gg-radio {
+  display: inline-flex; align-items: center; justify-content: center; flex: none;
+  width: 24px; height: 24px; box-sizing: border-box; border-radius: 50%;
+  border: var(--component-radio-ring-border-width) solid var(--component-radio-ring-default);
+}
+.gg-radio__dot { width: 12px; height: 12px; border-radius: 50%; background: var(--component-radio-dot-selected); transform: scale(0); transition: transform 120ms ease; }
+.gg-radio-option__input:checked ~ .gg-radio { border-color: var(--component-radio-ring-selected); }
+.gg-radio-option__input:checked ~ .gg-radio .gg-radio__dot { transform: scale(1); }

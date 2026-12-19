@@ -1,0 +1,88 @@
+/* button: every value comes from component/button/* tokens (see tokens.css). */
+.gg-button {
+  --bg: transparent;
+  --border: transparent;
+  --text: var(--component-button-tertiary-text-default);
+  --icon: var(--component-button-tertiary-icon-default);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--component-button-gap);
+  padding: 0 var(--component-button-padding-x);
+  border: var(--component-button-border-width) solid var(--border);
+  border-radius: var(--component-button-radius);
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--typography-family-primary);
+  font-size: var(--typography-body-b16-semi-size);
+  line-height: var(--typography-body-b16-semi-line-height);
+  font-weight: var(--typography-body-b16-semi-font-weight);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.gg-button svg { color: var(--icon); flex: none; }
+.gg-button:focus-visible { outline: 2px solid var(--semantic-color-border-brand-primary); outline-offset: 2px; }
+.gg-button:disabled { cursor: not-allowed; }
+.gg-button.is-loading { cursor: progress; }
+
+/* Sizes: Large 52 (chip / icon-only 48), Medium 44 (chip / icon-only 40) */
+.gg-button--large { height: 52px; }
+.gg-button--medium { height: 44px; padding: 0 var(--component-button-medium-padding-x); }
+.gg-button--full { width: 100%; }
+
+/* Primary */
+.gg-button--primary { --bg: var(--component-button-primary-bg-default); --border: var(--component-button-primary-border-default); --text: var(--component-button-primary-text-default); --icon: var(--component-button-primary-icon-default); }
+.gg-button--primary:active:not(:disabled) { --bg: var(--component-button-primary-bg-pressed); --border: var(--component-button-primary-border-pressed); --text: var(--component-button-primary-text-pressed); --icon: var(--component-button-primary-icon-pressed); }
+.gg-button--primary.gg-button--success { --bg: var(--component-button-primary-bg-success); --border: var(--component-button-primary-border-success); --text: var(--component-button-primary-text-success); --icon: var(--component-button-primary-icon-success); }
+.gg-button--primary.gg-button--danger { --bg: var(--component-button-primary-bg-danger); --border: var(--component-button-primary-border-danger); --text: var(--component-button-primary-text-danger); --icon: var(--component-button-primary-icon-danger); }
+.gg-button--primary.gg-button--caution { --bg: var(--component-button-primary-bg-caution); --border: var(--component-button-primary-border-caution); --text: var(--component-button-primary-text-caution); --icon: var(--component-button-primary-icon-caution); }
+.gg-button--primary:disabled:not(.is-loading) { --bg: var(--component-button-primary-bg-disabled); --border: var(--component-button-primary-border-disabled); --text: var(--component-button-primary-text-disabled); --icon: var(--component-button-primary-icon-disabled); }
+
+/* Secondary */
+.gg-button--secondary { --bg: var(--component-button-secondary-bg-default); --border: var(--component-button-secondary-border-default); --text: var(--component-button-secondary-text-default); --icon: var(--component-button-secondary-icon-default); }
+.gg-button--secondary:active:not(:disabled) { --bg: var(--component-button-secondary-bg-pressed); --border: var(--component-button-secondary-border-pressed); --text: var(--component-button-secondary-text-pressed); --icon: var(--component-button-secondary-icon-pressed); }
+.gg-button--secondary.gg-button--success { --bg: var(--component-button-secondary-bg-success); --border: var(--component-button-secondary-border-success); --text: var(--component-button-secondary-text-success); --icon: var(--component-button-secondary-icon-success); }
+.gg-button--secondary.gg-button--danger { --bg: var(--component-button-secondary-bg-danger); --border: var(--component-button-secondary-border-danger); --text: var(--component-button-secondary-text-danger); --icon: var(--component-button-secondary-icon-danger); }
+.gg-button--secondary.gg-button--caution { --bg: var(--component-button-secondary-bg-caution); --border: var(--component-button-secondary-border-caution); --text: var(--component-button-secondary-text-caution); --icon: var(--component-button-secondary-icon-caution); }
+.gg-button--secondary:disabled:not(.is-loading) { --bg: var(--component-button-secondary-bg-disabled); --border: var(--component-button-secondary-border-disabled); --text: var(--component-button-secondary-text-disabled); --icon: var(--component-button-secondary-icon-disabled); }
+
+/* Tertiary: no fill or border until pressed */
+.gg-button--tertiary:active:not(:disabled) { --bg: var(--component-button-tertiary-bg-pressed); --text: var(--component-button-tertiary-text-pressed); --icon: var(--component-button-tertiary-icon-pressed); }
+.gg-button--tertiary.gg-button--success { --text: var(--component-button-tertiary-text-success); --icon: var(--component-button-tertiary-icon-success); }
+.gg-button--tertiary.gg-button--danger { --text: var(--component-button-tertiary-text-danger); --icon: var(--component-button-tertiary-icon-danger); }
+.gg-button--tertiary.gg-button--caution { --text: var(--component-button-tertiary-text-caution); --icon: var(--component-button-tertiary-icon-caution); }
+.gg-button--tertiary:disabled:not(.is-loading) { --text: var(--component-button-tertiary-text-disabled); --icon: var(--component-button-tertiary-icon-disabled); }
+
+/* Link: text only, no padding */
+.gg-button--link { --text: var(--component-button-link-text-default); --icon: var(--component-button-link-icon-default); padding: 0; gap: var(--component-button-small-gap); }
+.gg-button--link:active:not(:disabled) { --text: var(--component-button-link-text-pressed); --icon: var(--component-button-link-icon-pressed); }
+.gg-button--link:disabled { --text: var(--component-button-link-text-disabled); --icon: var(--component-button-link-icon-disabled); }
+
+/* Chip: pill, Medium-weight label */
+.gg-button--chip {
+  border-width: var(--component-button-chip-border-width);
+  border-radius: var(--component-button-chip-radius);
+  padding: 0 var(--component-button-chip-padding-x);
+  font-weight: var(--typography-body-b16-med-font-weight);
+}
+.gg-button--chip.gg-button--large { height: 48px; }
+.gg-button--chip.gg-button--medium { height: 40px; padding: 0 var(--component-button-medium-padding-x); }
+.gg-button--chip.is-not-selected { --bg: var(--component-button-chip-bg-not-selected); --border: var(--component-button-chip-border-not-selected); --text: var(--component-button-chip-text-not-selected); --icon: var(--component-button-chip-icon-not-selected); }
+.gg-button--chip.is-selected { --bg: var(--component-button-chip-bg-selected); --border: var(--component-button-chip-border-selected); --text: var(--component-button-chip-text-selected); --icon: var(--component-button-chip-icon-selected); }
+.gg-button--chip:disabled { --bg: var(--component-button-chip-bg-disabled); --border: var(--component-button-chip-border-disabled); --text: var(--component-button-chip-text-disabled); --icon: var(--component-button-chip-icon-disabled); }
+
+/* Icon only: square, 48 / 40 */
+.gg-button--icon-only { padding: 0; gap: 0; border-radius: var(--component-button-icon-only-radius); --bg: var(--component-button-icon-only-bg-default); --border: var(--component-button-icon-only-border-default); --icon: var(--component-button-icon-only-icon-default); }
+.gg-button--icon-only.gg-button--large { width: 48px; height: 48px; }
+.gg-button--icon-only.gg-button--medium { width: 40px; height: 40px; }
+.gg-button--icon-only:active:not(:disabled) { --bg: var(--component-button-icon-only-bg-pressed); --border: var(--component-button-icon-only-border-pressed); --icon: var(--component-button-icon-only-icon-pressed); }
+.gg-button--icon-only.gg-button--success { --bg: var(--component-button-icon-only-bg-success); --border: var(--component-button-icon-only-border-success); --icon: var(--component-button-icon-only-icon-success); }
+.gg-button--icon-only.gg-button--danger { --bg: var(--component-button-icon-only-bg-danger); --border: var(--component-button-icon-only-border-danger); --icon: var(--component-button-icon-only-icon-danger); }
+.gg-button--icon-only.gg-button--caution { --bg: var(--component-button-icon-only-bg-caution); --border: var(--component-button-icon-only-border-caution); --icon: var(--component-button-icon-only-icon-caution); }
+.gg-button--icon-only:disabled:not(.is-loading) { --bg: var(--component-button-icon-only-bg-disabled); --border: var(--component-button-icon-only-border-disabled); --icon: var(--component-button-icon-only-icon-disabled); }
+
+.gg-spin { animation: gg-spin 900ms linear infinite; }
+@keyframes gg-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .gg-spin { animation-duration: 2.4s; } }

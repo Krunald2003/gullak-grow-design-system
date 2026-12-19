@@ -1,0 +1,55 @@
+/* Home building blocks. Each reads only its own component/<name>/* tokens.
+   Text sizes come from the .gg-text-* text-style classes in tokens.css. */
+.gg-gullak-card, .gg-section-header, .gg-goal-card, .gg-idea-tile, .gg-fund-row, .gg-trust-note { font-family: var(--typography-family-primary); box-sizing: border-box; }
+.gg-goal-card, .gg-idea-tile, .gg-fund-row { border: 0; background: none; padding: 0; text-align: left; cursor: pointer; font: inherit; color: inherit; }
+.gg-goal-card:focus-visible, .gg-idea-tile:focus-visible, .gg-fund-row:focus-visible { outline: 2px solid var(--semantic-color-border-brand-primary); outline-offset: 2px; }
+
+/* gullak-card */
+.gg-gullak-card {
+  display: flex; flex-direction: column; gap: var(--component-gullak-card-gap); width: 100%;
+  padding: var(--component-gullak-card-padding); border-radius: var(--component-gullak-card-radius);
+  background: var(--component-gullak-card-bg); color: var(--component-gullak-card-text);
+}
+.gg-gullak-card__top { display: flex; align-items: center; gap: var(--semantic-spacing-8); }
+.gg-gullak-card__amount, .gg-gullak-card__message { margin: 0; }
+.gg-gullak-card__amount { font-variant-numeric: tabular-nums; }
+
+/* section-header */
+.gg-section-header { display: flex; align-items: center; justify-content: space-between; gap: var(--component-section-header-gap); width: 100%; min-height: 32px; }
+.gg-section-header__title { margin: 0; color: var(--component-section-header-title); }
+
+/* goal-card */
+.gg-goal-card {
+  display: flex; flex-direction: column; gap: var(--component-goal-card-gap); width: 156px;
+  padding: var(--component-goal-card-padding); border-radius: var(--component-goal-card-radius);
+  background: var(--component-goal-card-bg); border: 1px solid var(--component-goal-card-border);
+}
+.gg-goal-card__icon { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: var(--semantic-radius-9999); background: var(--component-goal-card-icon-bg); color: var(--component-goal-card-icon); }
+.gg-goal-card__title { color: var(--component-goal-card-title); }
+.gg-goal-card__meta { color: var(--component-goal-card-meta); }
+.gg-goal-card__action { display: inline-flex; align-items: center; gap: var(--semantic-spacing-4); color: var(--component-goal-card-action); }
+
+/* idea-tile */
+.gg-idea-tile { display: flex; flex-direction: column; align-items: center; gap: var(--component-idea-tile-gap); width: 76px; }
+.gg-idea-tile__icon { display: inline-flex; align-items: center; justify-content: center; width: 52px; height: 52px; border-radius: var(--component-idea-tile-radius); background: var(--component-idea-tile-icon-bg); color: var(--component-idea-tile-icon); }
+.gg-idea-tile__label { color: var(--component-idea-tile-label); text-align: center; }
+
+/* fund-row */
+.gg-fund-row {
+  display: flex; align-items: center; gap: var(--component-fund-row-gap); width: 100%;
+  padding: var(--component-fund-row-padding-y) 0; border-bottom: 1px solid var(--component-fund-row-divider);
+}
+.gg-fund-row__logo { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 40px; height: 40px; border-radius: var(--semantic-radius-9999); background: var(--component-fund-row-logo-bg); color: var(--component-fund-row-logo-text); }
+.gg-fund-row__name { display: flex; flex-direction: column; gap: var(--semantic-spacing-2); flex: 1; min-width: 0; }
+.gg-fund-row__title { color: var(--component-fund-row-name); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.gg-fund-row__meta { color: var(--component-fund-row-meta); }
+.gg-fund-row__return { display: flex; flex-direction: column; align-items: flex-end; gap: var(--semantic-spacing-2); flex: none; }
+.gg-fund-row__value { color: var(--component-fund-row-return-positive); font-variant-numeric: tabular-nums; }
+
+/* trust-note */
+.gg-trust-note {
+  display: flex; align-items: center; gap: var(--component-trust-note-gap); width: 100%; margin: 0;
+  padding: var(--component-trust-note-padding); border-radius: var(--component-trust-note-radius);
+  background: var(--component-trust-note-bg); color: var(--component-trust-note-text);
+}
+.gg-trust-note svg { flex: none; color: var(--component-trust-note-icon); }

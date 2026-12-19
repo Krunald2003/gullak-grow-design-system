@@ -1,0 +1,3 @@
+/* Logo: component/logo/* tokens. */
+.gg-logo { display: inline-flex; line-height: 0; }
+.gg-logo--brand { background: var(--component-logo-bg-brand); border-radius: var(--component-logo-radius); }
