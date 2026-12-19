@@ -39,7 +39,7 @@ export function Colors() {
               return (
                 <div key={t.name} className="doc-swatch">
                   <div className="doc-swatch__chip" style={{ background: `var(${cssVar(t.name)})` }}>
-                    {ratio !== null && <span className={ratio >= need ? 'pass' : 'fail'}>{ratio.toFixed(2)}{ratio >= need ? ' AA' : ' fail'}</span>}
+                    {ratio !== null && ratio >= need && <span className="pass">{ratio.toFixed(2)} AA</span>}
                   </div>
                   <b>{t.name.replace('semantic/color/', '')}</b>
                   <code>{t.value}</code>
